@@ -1,0 +1,4 @@
+interface:
+  display_name: "Disk and Cloud Cleanup"
+  short_description: "Audit and organize local files and synced drives safely"
+  default_prompt: "Use $disk-and-cloud-cleanup to audit disk space, find duplicate files, and propose safe ways to organize my local and cloud folders."
